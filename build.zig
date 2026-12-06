@@ -61,7 +61,7 @@ pub fn build(b: *std.Build) void {
     // --- unit tests
     const unit_tests = b.addTest(.{
         .root_module = b.createModule(.{
-            .root_source_file = b.path("src/tests/all_tests.zig"),
+            .root_source_file = b.path("src/all_tests.zig"),
             .target = target,
             .optimize = .Debug,
         }),

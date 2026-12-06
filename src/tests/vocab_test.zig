@@ -3,10 +3,10 @@
 // special-token attributes/ordering and parse_special behaviour.
 
 const std = @import("std");
-const builder = @import("gguf/builder.zig");
-const model = @import("gguf/model.zig");
-const vocab_mod = @import("tokenizer/vocab.zig");
-const tokenizer_mod = @import("tokenizer/tokenizer.zig");
+const builder = @import("../gguf/builder.zig");
+const model = @import("../gguf/model.zig");
+const vocab_mod = @import("../tokenizer/vocab.zig");
+const tokenizer_mod = @import("../tokenizer/tokenizer.zig");
 
 const expect = std.testing.expect;
 const expectEqual = std.testing.expectEqual;

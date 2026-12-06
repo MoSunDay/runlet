@@ -4,12 +4,12 @@
 // qwen35 model file via mmap.
 
 const std = @import("std");
-const types = @import("gguf/types.zig");
-const values = @import("gguf/values.zig");
-const reader = @import("gguf/reader.zig");
-const model = @import("gguf/model.zig");
-const mmap = @import("gguf/mmap.zig");
-const builder = @import("gguf/builder.zig");
+const types = @import("../gguf/types.zig");
+const values = @import("../gguf/values.zig");
+const reader = @import("../gguf/reader.zig");
+const model = @import("../gguf/model.zig");
+const mmap = @import("../gguf/mmap.zig");
+const builder = @import("../gguf/builder.zig");
 
 const expect = std.testing.expect;
 const expectEqual = std.testing.expectEqual;

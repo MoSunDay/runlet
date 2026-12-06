@@ -5,9 +5,9 @@
 // the goldens are not available on this machine.
 
 const std = @import("std");
-const model = @import("gguf/model.zig");
-const vocab_mod = @import("tokenizer/vocab.zig");
-const tokenizer_mod = @import("tokenizer/tokenizer.zig");
+const model = @import("../gguf/model.zig");
+const vocab_mod = @import("../tokenizer/vocab.zig");
+const tokenizer_mod = @import("../tokenizer/tokenizer.zig");
 
 const real_model = "/root/models/Qwen3.8-27B-Cold-Fusion-GAIN-V1.1-NM-DAU-NEO-MAX-NEO-MTP-IQ4_NL.gguf";
 const fixture_dir = "src/tests/fixtures";
