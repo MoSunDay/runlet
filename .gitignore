@@ -1,0 +1,20 @@
+# 只读参考仓库（clone 到本地对照用，不进版本库）
+link_repos/
+
+# 模型权重与本地数据
+models/
+*.gguf
+
+# Zig 构建产物
+.zig-cache/
+zig-out/
+bin/
+
+# GPU 构建产物
+*.cubin
+*.ptx.bin
+*.nvptx
+
+# 编辑器/系统
+.DS_Store
+*.swp

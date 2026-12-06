@@ -1,0 +1,6 @@
+# 参考仓库 SHA 快照（depth=1，2026-12-06T05:55Z clone）
+# 用途：数值/语义对照的钉版；基线漂移时重新生成 goldens（R8）
+vllm       c0e35334b8c4c904f45bd41eea3035a6634377d4 https://github.com/vllm-project/vllm.git
+sglang     55a0b6d1cd7b34c08e11d79f29fad50d4e6572df https://github.com/sgl-project/sglang.git
+llama.cpp  fa6c72c7521327a6c2c1ffdef3ba6fc4232fdd4f https://github.com/MoSunDay/llama.cpp.git
+llm.asm    ac8685a0aa4b676d90ecd4ad006153501ab0cf0c https://github.com/alesha-pro/llm.asm.git
