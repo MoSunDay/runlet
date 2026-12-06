@@ -4,6 +4,8 @@
 
 | ID | 任务 | 优先级/阶段 | 完成定义与验收 | 依赖 |
 |---|---|---|---|---|
+
+> 进度：**T0 ✅ T1 ✅ T2 ✅ T3 ✅**（第一轮交付，实测见 `07-round1.md`）。下一项：T4 参考前向。
 | T0 | 仓库脚手架：.gitignore/README/plans/ + push main | P0/阻塞排除 | push 成功，git status 干净 | - |
 | T1 | clone 4 参考仓库到 link_repos，SHA 记录 | P0 | 4 仓库就位，SHA 入 plans/REPOS.sha | T0 |
 | T2 | build 管线：ptxas sm_70/sm_75->cubin->embed；driver-API hello kernel | P0 | 2080Ti cubin 直载 + compute_70 PTX JIT 双路径跑通 | T0 |
@@ -31,12 +33,12 @@ bench（T14）的 PCIe/迁移基准提前到 T17 开发前拿到实际带宽，�
 | ID | 风险 | 缓解 | 归属 |
 |---|---|---|---|
 | R1 | Volta mma 仅 f16 累加（精度）| split-K fp32 晋升；T4 阈值把关 | K1/sm_70 |
-| R2 | m8n8k4 在 sm_75 JIT 兼容性未知 | T0 后 spike；失败则 sm_70 验证移至远端节点 | T2 |
+| R2 | m8n8k4 在 sm_75 JIT 兼容性未知 | T0 后 spike；失败则 sm_70 验证移至远端节点（已初步缓解：driver 565 JIT sm_70 PTX 通过，07-round1）| T2 |
 | R3 | GDN chunked scan 复杂 | 先递归后 chunked；语义对照 gated_delta_net.cu + sglang FLA | T7 |
 | R4 | SSM 150MB/seq 的 batch 预算 | LRU 驱逐 + fp16 状态选项（精度 T7 把关）| 02.3 |
 | R5 | 22GB 显存紧 | 默认 ctx 16K + 预留分配表（02.4）| T9 |
 | R6 | 无 bf16 | 全程 fp32 累加（Volta 例外并监控）| 全局 |
-| R7 | zig 0.16 API 漂移 | 锁定 0.16.0 | T2 |
+| R7 | zig 0.16 API 漂移 | 锁定 0.16.0；漂移实录见 07-round1 §7.5（已缓解）| T2 |
 | R8 | fork 漂移（基线变动）| 钉 SHA、golden 重生成 | T1/T4 |
 | **R9** | **offload 传输争抢带宽 / PCIe 实际带宽未知** | **独立 copy stream + 块组批量 + desc 提前下发；T14 先实测 PCIe 双向带宽再定 zcopy 默认；p99 红线 10%** | **T17** |
 | R10 | pinned host 池 16GB 占满系统内存（宿主 62G/可用 24G）| 池容量可配 + 水位 90% 驱逐；启动时探测可用内存自适应上限 | T17 |

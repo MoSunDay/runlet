@@ -41,7 +41,6 @@ runlet/
       04-runtime.md             paged KV / 分层 offload / 调度 / 投机
       05-build-and-api.md       构建管线 / 验证体系 / HTTP API
       06-todo-risk-matrix.md    T0-T17 任务矩阵 + 风险 R1-R9
-  link_repos/     只读参考仓库（gitignored：vllm / sglang / llama.cpp / llm.asm）
   src/            Zig 宿主（T3 起落地）
   kernels/        PTX/SASS（T5 起落地：ptx/sm70/ 与 ptx/sm75/）
   build.zig       ptxas -> cubin -> @embedFile
@@ -49,7 +48,7 @@ runlet/
 
 ## 状态
 
-当前：**T0（脚手架 + 计划落地）**。路线图见 `plans/qwen38-27b-engine/06-todo-risk-matrix.md`。
+当前：**第一轮交付完成（T0-T3）**：zig build 管线 + GPU driver-API 双路径 smoke（cubin 直载 / PTX JIT）+ GGUF v3 解析 mmap + Qwen35 tokenizer（vs llama.cpp 2400/2400 = 100% 一致）。详见 `plans/qwen38-27b-engine/07-round1.md`。
 
 P0 = 正确性 + 核心性能（T0-T8） -> P1 = 服务化与吞吐（T9-T14） -> P2 = 稳定性 + Qwen4 预留（T15-T17）。
 

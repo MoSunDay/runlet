@@ -1,0 +1,1200 @@
+你好，世界！这是一段中文测试文本。
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。
+分页注意力、连续批处理、投机解码与分层 KV 缓存。
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。
+空格 测试：中文 与 English 混排 以及 1234567890 数字。
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+The quick brown fox jumps over the lazy dog.
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.
+Tabs	and    multiple   spaces  everywhere.   
+   Leading whitespace with trailing:  
+URL test: https://example.com/path?q=runlet&v=0.1#frag
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1
+def add(a, b): return a + b
+fn main() !void { const x: u32 = 42; }
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;
+#include <stdio.h> int main() { printf("hin"); return 0; }
+    indented code with 4 spaces and	one tab then 2  spaces
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%';
+emoji: 😀😁😂🤔🚀
+ZWJ family: 👨‍👩‍👦‍👦
+skin tone: 👍🏻 👍🏽 🧑🏿
+flags: 🇨🇳 🇺🇸 🇯🇵
+keycap: 1️⃣ #️⃣ mixed with é́ combining
+symbols: ❤️ ⚽ 🎵 © ® ™
+Russian: Синий трактор, 12345, ежик
+Greek: καλημέρα κόσμε
+Japanese: カタカナとひらがな、漢字の混在。
+Korean: 한국어 연습입니다 123
+Arabic: السلام عليكم 42
+Hebrew: שלום עולם 7
+Devanagari: नमस्ते दुनिया
+Thai: สวัสดี่ครับ
+Fullwidth: ＡＢＳ １２３ ｊｋ
+Combining marks: á ê ï õ u͆ x̧
+underscore_between_words: foo_bar baz_qux_42
+digits_adjacent_letters: abc123def456ghi789
+single digits: 1 2 3 4 5 6 7 8 9 0
+mixed run: a1b2c3 d4e5f6 _7_8_9_
+decimal floats: 3.14159 2.71828 0.5 .5 5.
+dates/times: 2026-12-06 14:23:59 2026/12/06
+apostrophe edges: '' ''' '''s' 'll' 'd' 've'
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b'
+no-break space: a b  c d
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}
+XML: <tag attr='v'>text</tag>
+SQL injection-ish: '; DROP TABLE users; --
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠
+money: $5,000 €99 £100 ¥123
+chemistry: H2O CO2 C6H12O6 NaCl+
+version: v1.2.3-beta+build.12345
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin
+你好，世界！这是一段中文测试文本。  
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。  
+分页注意力、连续批处理、投机解码与分层 KV 缓存。  
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。  
+空格 测试：中文 与 English 混排 以及 1234567890 数字。  
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！  
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。  
+The quick brown fox jumps over the lazy dog.  
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.  
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.  
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.  
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.  
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.  
+Tabs	and    multiple   spaces  everywhere.     
+   Leading whitespace with trailing:    
+URL test: https://example.com/path?q=runlet&v=0.1#frag  
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1  
+def add(a, b): return a + b  
+fn main() !void { const x: u32 = 42; }  
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }  
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;  
+#include <stdio.h> int main() { printf("hin"); return 0; }  
+    indented code with 4 spaces and	one tab then 2  spaces  
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;  
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%';  
+emoji: 😀😁😂🤔🚀  
+ZWJ family: 👨‍👩‍👦‍👦  
+skin tone: 👍🏻 👍🏽 🧑🏿  
+flags: 🇨🇳 🇺🇸 🇯🇵  
+keycap: 1️⃣ #️⃣ mixed with é́ combining  
+symbols: ❤️ ⚽ 🎵 © ® ™  
+Russian: Синий трактор, 12345, ежик  
+Greek: καλημέρα κόσμε  
+Japanese: カタカナとひらがな、漢字の混在。  
+Korean: 한국어 연습입니다 123  
+Arabic: السلام عليكم 42  
+Hebrew: שלום עולם 7  
+Devanagari: नमस्ते दुनिया  
+Thai: สวัสดี่ครับ  
+Fullwidth: ＡＢＳ １２３ ｊｋ  
+Combining marks: á ê ï õ u͆ x̧  
+underscore_between_words: foo_bar baz_qux_42  
+digits_adjacent_letters: abc123def456ghi789  
+single digits: 1 2 3 4 5 6 7 8 9 0  
+mixed run: a1b2c3 d4e5f6 _7_8_9_  
+decimal floats: 3.14159 2.71828 0.5 .5 5.  
+dates/times: 2026-12-06 14:23:59 2026/12/06  
+apostrophe edges: '' ''' '''s' 'll' 'd' 've'  
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT  
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b'  
+no-break space: a b  c d  
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}  
+XML: <tag attr='v'>text</tag>  
+SQL injection-ish: '; DROP TABLE users; --  
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠  
+money: $5,000 €99 £100 ¥123  
+chemistry: H2O CO2 C6H12O6 NaCl+  
+version: v1.2.3-beta+build.12345  
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin  
+ 你好，世界！这是一段中文测试文本。
+ 单机单卡极致推理引擎：手写 PTX 与 SASS 内核。
+ 分页注意力、连续批处理、投机解码与分层 KV 缓存。
+ 混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。
+ 空格 测试：中文 与 English 混排 以及 1234567890 数字。
+ 标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+ 长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+ The quick brown fox jumps over the lazy dog.
+ Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.
+ Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+ MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.
+ A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.
+ Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.
+ Tabs	and    multiple   spaces  everywhere.   
+    Leading whitespace with trailing:  
+ URL test: https://example.com/path?q=runlet&v=0.1#frag
+ Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1
+ def add(a, b): return a + b
+ fn main() !void { const x: u32 = 42; }
+ for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }
+ if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;
+ #include <stdio.h> int main() { printf("hin"); return 0; }
+     indented code with 4 spaces and	one tab then 2  spaces
+ a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;
+ SELECT * FROM users WHERE id=123 AND name LIKE '%q%';
+ emoji: 😀😁😂🤔🚀
+ ZWJ family: 👨‍👩‍👦‍👦
+ skin tone: 👍🏻 👍🏽 🧑🏿
+ flags: 🇨🇳 🇺🇸 🇯🇵
+ keycap: 1️⃣ #️⃣ mixed with é́ combining
+ symbols: ❤️ ⚽ 🎵 © ® ™
+ Russian: Синий трактор, 12345, ежик
+ Greek: καλημέρα κόσμε
+ Japanese: カタカナとひらがな、漢字の混在。
+ Korean: 한국어 연습입니다 123
+ Arabic: السلام عليكم 42
+ Hebrew: שלום עולם 7
+ Devanagari: नमस्ते दुनिया
+ Thai: สวัสดี่ครับ
+ Fullwidth: ＡＢＳ １２３ ｊｋ
+ Combining marks: á ê ï õ u͆ x̧
+ underscore_between_words: foo_bar baz_qux_42
+ digits_adjacent_letters: abc123def456ghi789
+ single digits: 1 2 3 4 5 6 7 8 9 0
+ mixed run: a1b2c3 d4e5f6 _7_8_9_
+ decimal floats: 3.14159 2.71828 0.5 .5 5.
+ dates/times: 2026-12-06 14:23:59 2026/12/06
+ apostrophe edges: '' ''' '''s' 'll' 'd' 've'
+ contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT
+ whitespace+letters: ' a', 'a ', ' a a ', 'a  b'
+ no-break space: a b  c d
+ JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}
+ XML: <tag attr='v'>text</tag>
+ SQL injection-ish: '; DROP TABLE users; --
+ math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠
+ money: $5,000 €99 £100 ¥123
+ chemistry: H2O CO2 C6H12O6 NaCl+
+ version: v1.2.3-beta+build.12345
+ path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin
+你好，世界！这是一段中文测试文本。 'VE
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。 'D
+分页注意力、连续批处理、投机解码与分层 KV 缓存。 'Ll
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。 's
+空格 测试：中文 与 English 混排 以及 1234567890 数字。 't
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！ 're
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。 've
+The quick brown fox jumps over the lazy dog. 'm
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see. 'll
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE. 'd
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am. 'S
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890. 'T
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star. 'Re
+Tabs	and    multiple   spaces  everywhere.    'RE
+   Leading whitespace with trailing:   'LL
+URL test: https://example.com/path?q=runlet&v=0.1#frag 'VE
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1 'D
+def add(a, b): return a + b 'Ll
+fn main() !void { const x: u32 = 42; } 's
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; } 't
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a; 're
+#include <stdio.h> int main() { printf("hin"); return 0; } 've
+    indented code with 4 spaces and	one tab then 2  spaces 'm
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q; 'll
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%'; 'd
+emoji: 😀😁😂🤔🚀 'S
+ZWJ family: 👨‍👩‍👦‍👦 'T
+skin tone: 👍🏻 👍🏽 🧑🏿 'Re
+flags: 🇨🇳 🇺🇸 🇯🇵 'RE
+keycap: 1️⃣ #️⃣ mixed with é́ combining 'LL
+symbols: ❤️ ⚽ 🎵 © ® ™ 'VE
+Russian: Синий трактор, 12345, ежик 'D
+Greek: καλημέρα κόσμε 'Ll
+Japanese: カタカナとひらがな、漢字の混在。 's
+Korean: 한국어 연습입니다 123 't
+Arabic: السلام عليكم 42 're
+Hebrew: שלום עולם 7 've
+Devanagari: नमस्ते दुनिया 'm
+Thai: สวัสดี่ครับ 'll
+Fullwidth: ＡＢＳ １２３ ｊｋ 'd
+Combining marks: á ê ï õ u͆ x̧ 'S
+underscore_between_words: foo_bar baz_qux_42 'T
+digits_adjacent_letters: abc123def456ghi789 'Re
+single digits: 1 2 3 4 5 6 7 8 9 0 'RE
+mixed run: a1b2c3 d4e5f6 _7_8_9_ 'LL
+decimal floats: 3.14159 2.71828 0.5 .5 5. 'VE
+dates/times: 2026-12-06 14:23:59 2026/12/06 'D
+apostrophe edges: '' ''' '''s' 'll' 'd' 've' 'Ll
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT 's
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b' 't
+no-break space: a b  c d 're
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]} 've
+XML: <tag attr='v'>text</tag> 'm
+SQL injection-ish: '; DROP TABLE users; -- 'll
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠ 'd
+money: $5,000 €99 £100 ¥123 'S
+chemistry: H2O CO2 C6H12O6 NaCl+ 'T
+version: v1.2.3-beta+build.12345 'Re
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin 'RE
+你好，世界！这是一段中文测试文本。 123666
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。 123777
+分页注意力、连续批处理、投机解码与分层 KV 缓存。 123888
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。 123999
+空格 测试：中文 与 English 混排 以及 1234567890 数字。 123000
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！ 123111
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。 123222
+The quick brown fox jumps over the lazy dog. 123333
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see. 123444
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE. 123555
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am. 123666
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890. 123777
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star. 123888
+Tabs	and    multiple   spaces  everywhere.    123999
+   Leading whitespace with trailing:   123000
+URL test: https://example.com/path?q=runlet&v=0.1#frag 123111
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1 123222
+def add(a, b): return a + b 123333
+fn main() !void { const x: u32 = 42; } 123444
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; } 123555
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a; 123666
+#include <stdio.h> int main() { printf("hin"); return 0; } 123777
+    indented code with 4 spaces and	one tab then 2  spaces 123888
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q; 123999
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%'; 123000
+emoji: 😀😁😂🤔🚀 123111
+ZWJ family: 👨‍👩‍👦‍👦 123222
+skin tone: 👍🏻 👍🏽 🧑🏿 123333
+flags: 🇨🇳 🇺🇸 🇯🇵 123444
+keycap: 1️⃣ #️⃣ mixed with é́ combining 123555
+symbols: ❤️ ⚽ 🎵 © ® ™ 123666
+Russian: Синий трактор, 12345, ежик 123777
+Greek: καλημέρα κόσμε 123888
+Japanese: カタカナとひらがな、漢字の混在。 123999
+Korean: 한국어 연습입니다 123 123000
+Arabic: السلام عليكم 42 123111
+Hebrew: שלום עולם 7 123222
+Devanagari: नमस्ते दुनिया 123333
+Thai: สวัสดี่ครับ 123444
+Fullwidth: ＡＢＳ １２３ ｊｋ 123555
+Combining marks: á ê ï õ u͆ x̧ 123666
+underscore_between_words: foo_bar baz_qux_42 123777
+digits_adjacent_letters: abc123def456ghi789 123888
+single digits: 1 2 3 4 5 6 7 8 9 0 123999
+mixed run: a1b2c3 d4e5f6 _7_8_9_ 123000
+decimal floats: 3.14159 2.71828 0.5 .5 5. 123111
+dates/times: 2026-12-06 14:23:59 2026/12/06 123222
+apostrophe edges: '' ''' '''s' 'll' 'd' 've' 123333
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT 123444
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b' 123555
+no-break space: a b  c d 123666
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]} 123777
+XML: <tag attr='v'>text</tag> 123888
+SQL injection-ish: '; DROP TABLE users; -- 123999
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠ 123000
+money: $5,000 €99 £100 ¥123 123111
+chemistry: H2O CO2 C6H12O6 NaCl+ 123222
+version: v1.2.3-beta+build.12345 123333
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin 123444
+你好，世界！这是一段中文测试文本。
+单机单卡极致推理引擎：手写 ptx 与 sass 内核。
+分页注意力、连续批处理、投机解码与分层 kv 缓存。
+混合精度 GEMM：IQ4_NL 量化 + DP4A 与 FP16 张量核心双路径。
+空格 测试：中文 与 ENGLISH 混排 以及 1234567890 数字。
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG.
+DON'T STOP; IT'S PETER'S AND THEY'RE ALL WE'VE GOT. I'D GO, YOU'LL SEE.
+QUOTING 'THIS' AND 'THAT' PLUS I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+MIXEDCASE CONTRACTION: O'CLOCK, ROCK 'N' ROLL, Y'ALL, MA'AM.
+A SENTENCE WITH  NUMBERS 1 22 333 4444 55555 AND 12345678901234567890.
+PUNCTUATION: (PARENTHESIS) [BRACKETS] {BRACES} <ANGLES> @AT #HASH $DOLLAR %PCT ^CARET &AMP *STAR.
+TABS	AND    MULTIPLE   SPACES  EVERYWHERE.   
+   LEADING WHITESPACE WITH TRAILING:  
+URL TEST: HTTPS://EXAMPLE.COM/PATH?Q=RUNLET&V=0.1#FRAG
+EMAIL: SOMEONE@EXAMPLE.COM; IPV6: ::1; IPV4: 10.0.0.1
+DEF ADD(A, B): RETURN A + B
+FN MAIN() !VOID { CONST X: U32 = 42; }
+FOR (INT I = 0; I < N; ++I) { C[I] = A[I] + B[I]; }
+IF (X >= 0 && Y <= 10) Z = A | B ^ C; ELSE Z = ~A;
+#INCLUDE <STDIO.H> INT MAIN() { PRINTF("HIN"); RETURN 0; }
+    INDENTED CODE WITH 4 SPACES AND	ONE TAB THEN 2  SPACES
+A=B+C*D/E-F%G; H<<=2; I>>=1; J&=K; L|=M; N^=O; P~=Q;
+SELECT * FROM USERS WHERE ID=123 AND NAME LIKE '%Q%';
+EMOJI: 😀😁😂🤔🚀
+ZWJ FAMILY: 👨‍👩‍👦‍👦
+SKIN TONE: 👍🏻 👍🏽 🧑🏿
+FLAGS: 🇨🇳 🇺🇸 🇯🇵
+KEYCAP: 1️⃣ #️⃣ MIXED WITH É́ COMBINING
+SYMBOLS: ❤️ ⚽ 🎵 © ® ™
+RUSSIAN: СИНИЙ ТРАКТОР, 12345, ЕЖИК
+GREEK: ΚΑΛΗΜΈΡΑ ΚΌΣΜΕ
+JAPANESE: カタカナとひらがな、漢字の混在。
+KOREAN: 한국어 연습입니다 123
+ARABIC: السلام عليكم 42
+HEBREW: שלום עולם 7
+DEVANAGARI: नमस्ते दुनिया
+THAI: สวัสดี่ครับ
+FULLWIDTH: ＡＢＳ １２３ ＪＫ
+COMBINING MARKS: Á Ê Ï Õ U͆ X̧
+UNDERSCORE_BETWEEN_WORDS: FOO_BAR BAZ_QUX_42
+DIGITS_ADJACENT_LETTERS: ABC123DEF456GHI789
+SINGLE DIGITS: 1 2 3 4 5 6 7 8 9 0
+MIXED RUN: A1B2C3 D4E5F6 _7_8_9_
+DECIMAL FLOATS: 3.14159 2.71828 0.5 .5 5.
+DATES/TIMES: 2026-12-06 14:23:59 2026/12/06
+APOSTROPHE EDGES: '' ''' '''S' 'LL' 'D' 'VE'
+CONTRACT LOOKAHEAD: DON'TYOU WE'LLSEE I'DGO IT'SS HE'ST
+WHITESPACE+LETTERS: ' A', 'A ', ' A A ', 'A  B'
+NO-BREAK SPACE: A B  C D
+JSON: {"KEY": "VALUE", "N": 42, "ARR": [1, 2, 3]}
+XML: <TAG ATTR='V'>TEXT</TAG>
+SQL INJECTION-ISH: '; DROP TABLE USERS; --
+MATH: X² + Y² = Z²; ∑Aᵢ ∀X ∃Y ≤ ≥ ≠
+MONEY: $5,000 €99 £100 ¥123
+CHEMISTRY: H2O CO2 C6H12O6 NACL+
+VERSION: V1.2.3-BETA+BUILD.12345
+PATH: /USR/LOCAL/CUDA-12.8/BIN/PTXAS -ARCH=SM_75 -O HELLO.CUBIN
+你好，世界！这是一段中文测试文本。
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。
+分页注意力、连续批处理、投机解码与分层 KV 缓存。
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。
+空格 测试：中文 与 English 混排 以及 1234567890 数字。
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+The quick brown fox jumps over the lazy dog.
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.
+Tabs	and    multiple   spaces  everywhere.   
+   Leading whitespace with trailing:  
+URL test: https://example.com/path?q=runlet&v=0.1#frag
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1
+def add(a, b): return a + b
+fn main() !void { const x: u32 = 42; }
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;
+#include <stdio.h> int main() { printf("hin"); return 0; }
+    indented code with 4 spaces and	one tab then 2  spaces
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%';
+emoji: 😀😁😂🤔🚀
+ZWJ family: 👨‍👩‍👦‍👦
+skin tone: 👍🏻 👍🏽 🧑🏿
+flags: 🇨🇳 🇺🇸 🇯🇵
+keycap: 1️⃣ #️⃣ mixed with é́ combining
+symbols: ❤️ ⚽ 🎵 © ® ™
+Russian: Синий трактор, 12345, ежик
+Greek: καλημέρα κόσμε
+Japanese: カタカナとひらがな、漢字の混在。
+Korean: 한국어 연습입니다 123
+Arabic: السلام عليكم 42
+Hebrew: שלום עולם 7
+Devanagari: नमस्ते दुनिया
+Thai: สวัสดี่ครับ
+Fullwidth: ＡＢＳ １２３ ｊｋ
+Combining marks: á ê ï õ u͆ x̧
+underscore_between_words: foo_bar baz_qux_42
+digits_adjacent_letters: abc123def456ghi789
+single digits: 1 2 3 4 5 6 7 8 9 0
+mixed run: a1b2c3 d4e5f6 _7_8_9_
+decimal floats: 3.14159 2.71828 0.5 .5 5.
+dates/times: 2026-12-06 14:23:59 2026/12/06
+apostrophe edges: '' ''' '''s' 'll' 'd' 've'
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b'
+no-break space: a b  c d
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}
+XML: <tag attr='v'>text</tag>
+SQL injection-ish: '; DROP TABLE users; --
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠
+money: $5,000 €99 £100 ¥123
+chemistry: H2O CO2 C6H12O6 NaCl+
+version: v1.2.3-beta+build.12345
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin
+你好，世界！这是一段中文测试文本。  
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。  
+分页注意力、连续批处理、投机解码与分层 KV 缓存。  
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。  
+空格 测试：中文 与 English 混排 以及 1234567890 数字。  
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！  
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。  
+The quick brown fox jumps over the lazy dog.  
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.  
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.  
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.  
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.  
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.  
+Tabs	and    multiple   spaces  everywhere.     
+   Leading whitespace with trailing:    
+URL test: https://example.com/path?q=runlet&v=0.1#frag  
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1  
+def add(a, b): return a + b  
+fn main() !void { const x: u32 = 42; }  
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }  
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;  
+#include <stdio.h> int main() { printf("hin"); return 0; }  
+    indented code with 4 spaces and	one tab then 2  spaces  
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;  
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%';  
+emoji: 😀😁😂🤔🚀  
+ZWJ family: 👨‍👩‍👦‍👦  
+skin tone: 👍🏻 👍🏽 🧑🏿  
+flags: 🇨🇳 🇺🇸 🇯🇵  
+keycap: 1️⃣ #️⃣ mixed with é́ combining  
+symbols: ❤️ ⚽ 🎵 © ® ™  
+Russian: Синий трактор, 12345, ежик  
+Greek: καλημέρα κόσμε  
+Japanese: カタカナとひらがな、漢字の混在。  
+Korean: 한국어 연습입니다 123  
+Arabic: السلام عليكم 42  
+Hebrew: שלום עולם 7  
+Devanagari: नमस्ते दुनिया  
+Thai: สวัสดี่ครับ  
+Fullwidth: ＡＢＳ １２３ ｊｋ  
+Combining marks: á ê ï õ u͆ x̧  
+underscore_between_words: foo_bar baz_qux_42  
+digits_adjacent_letters: abc123def456ghi789  
+single digits: 1 2 3 4 5 6 7 8 9 0  
+mixed run: a1b2c3 d4e5f6 _7_8_9_  
+decimal floats: 3.14159 2.71828 0.5 .5 5.  
+dates/times: 2026-12-06 14:23:59 2026/12/06  
+apostrophe edges: '' ''' '''s' 'll' 'd' 've'  
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT  
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b'  
+no-break space: a b  c d  
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}  
+XML: <tag attr='v'>text</tag>  
+SQL injection-ish: '; DROP TABLE users; --  
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠  
+money: $5,000 €99 £100 ¥123  
+chemistry: H2O CO2 C6H12O6 NaCl+  
+version: v1.2.3-beta+build.12345  
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin  
+ 你好，世界！这是一段中文测试文本。
+ 单机单卡极致推理引擎：手写 PTX 与 SASS 内核。
+ 分页注意力、连续批处理、投机解码与分层 KV 缓存。
+ 混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。
+ 空格 测试：中文 与 English 混排 以及 1234567890 数字。
+ 标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+ 长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+ The quick brown fox jumps over the lazy dog.
+ Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.
+ Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+ MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.
+ A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.
+ Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.
+ Tabs	and    multiple   spaces  everywhere.   
+    Leading whitespace with trailing:  
+ URL test: https://example.com/path?q=runlet&v=0.1#frag
+ Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1
+ def add(a, b): return a + b
+ fn main() !void { const x: u32 = 42; }
+ for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }
+ if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;
+ #include <stdio.h> int main() { printf("hin"); return 0; }
+     indented code with 4 spaces and	one tab then 2  spaces
+ a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;
+ SELECT * FROM users WHERE id=123 AND name LIKE '%q%';
+ emoji: 😀😁😂🤔🚀
+ ZWJ family: 👨‍👩‍👦‍👦
+ skin tone: 👍🏻 👍🏽 🧑🏿
+ flags: 🇨🇳 🇺🇸 🇯🇵
+ keycap: 1️⃣ #️⃣ mixed with é́ combining
+ symbols: ❤️ ⚽ 🎵 © ® ™
+ Russian: Синий трактор, 12345, ежик
+ Greek: καλημέρα κόσμε
+ Japanese: カタカナとひらがな、漢字の混在。
+ Korean: 한국어 연습입니다 123
+ Arabic: السلام عليكم 42
+ Hebrew: שלום עולם 7
+ Devanagari: नमस्ते दुनिया
+ Thai: สวัสดี่ครับ
+ Fullwidth: ＡＢＳ １２３ ｊｋ
+ Combining marks: á ê ï õ u͆ x̧
+ underscore_between_words: foo_bar baz_qux_42
+ digits_adjacent_letters: abc123def456ghi789
+ single digits: 1 2 3 4 5 6 7 8 9 0
+ mixed run: a1b2c3 d4e5f6 _7_8_9_
+ decimal floats: 3.14159 2.71828 0.5 .5 5.
+ dates/times: 2026-12-06 14:23:59 2026/12/06
+ apostrophe edges: '' ''' '''s' 'll' 'd' 've'
+ contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT
+ whitespace+letters: ' a', 'a ', ' a a ', 'a  b'
+ no-break space: a b  c d
+ JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}
+ XML: <tag attr='v'>text</tag>
+ SQL injection-ish: '; DROP TABLE users; --
+ math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠
+ money: $5,000 €99 £100 ¥123
+ chemistry: H2O CO2 C6H12O6 NaCl+
+ version: v1.2.3-beta+build.12345
+ path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin
+你好，世界！这是一段中文测试文本。 'd
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。 'S
+分页注意力、连续批处理、投机解码与分层 KV 缓存。 'T
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。 'Re
+空格 测试：中文 与 English 混排 以及 1234567890 数字。 'RE
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！ 'LL
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。 'VE
+The quick brown fox jumps over the lazy dog. 'D
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see. 'Ll
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE. 's
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am. 't
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890. 're
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star. 've
+Tabs	and    multiple   spaces  everywhere.    'm
+   Leading whitespace with trailing:   'll
+URL test: https://example.com/path?q=runlet&v=0.1#frag 'd
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1 'S
+def add(a, b): return a + b 'T
+fn main() !void { const x: u32 = 42; } 'Re
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; } 'RE
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a; 'LL
+#include <stdio.h> int main() { printf("hin"); return 0; } 'VE
+    indented code with 4 spaces and	one tab then 2  spaces 'D
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q; 'Ll
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%'; 's
+emoji: 😀😁😂🤔🚀 't
+ZWJ family: 👨‍👩‍👦‍👦 're
+skin tone: 👍🏻 👍🏽 🧑🏿 've
+flags: 🇨🇳 🇺🇸 🇯🇵 'm
+keycap: 1️⃣ #️⃣ mixed with é́ combining 'll
+symbols: ❤️ ⚽ 🎵 © ® ™ 'd
+Russian: Синий трактор, 12345, ежик 'S
+Greek: καλημέρα κόσμε 'T
+Japanese: カタカナとひらがな、漢字の混在。 'Re
+Korean: 한국어 연습입니다 123 'RE
+Arabic: السلام عليكم 42 'LL
+Hebrew: שלום עולם 7 'VE
+Devanagari: नमस्ते दुनिया 'D
+Thai: สวัสดี่ครับ 'Ll
+Fullwidth: ＡＢＳ １２３ ｊｋ 's
+Combining marks: á ê ï õ u͆ x̧ 't
+underscore_between_words: foo_bar baz_qux_42 're
+digits_adjacent_letters: abc123def456ghi789 've
+single digits: 1 2 3 4 5 6 7 8 9 0 'm
+mixed run: a1b2c3 d4e5f6 _7_8_9_ 'll
+decimal floats: 3.14159 2.71828 0.5 .5 5. 'd
+dates/times: 2026-12-06 14:23:59 2026/12/06 'S
+apostrophe edges: '' ''' '''s' 'll' 'd' 've' 'T
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT 'Re
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b' 'RE
+no-break space: a b  c d 'LL
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]} 'VE
+XML: <tag attr='v'>text</tag> 'D
+SQL injection-ish: '; DROP TABLE users; -- 'Ll
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠ 's
+money: $5,000 €99 £100 ¥123 't
+chemistry: H2O CO2 C6H12O6 NaCl+ 're
+version: v1.2.3-beta+build.12345 've
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin 'm
+你好，世界！这是一段中文测试文本。 123000
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。 123111
+分页注意力、连续批处理、投机解码与分层 KV 缓存。 123222
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。 123333
+空格 测试：中文 与 English 混排 以及 1234567890 数字。 123444
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！ 123555
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。 123666
+The quick brown fox jumps over the lazy dog. 123777
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see. 123888
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE. 123999
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am. 123000
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890. 123111
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star. 123222
+Tabs	and    multiple   spaces  everywhere.    123333
+   Leading whitespace with trailing:   123444
+URL test: https://example.com/path?q=runlet&v=0.1#frag 123555
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1 123666
+def add(a, b): return a + b 123777
+fn main() !void { const x: u32 = 42; } 123888
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; } 123999
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a; 123000
+#include <stdio.h> int main() { printf("hin"); return 0; } 123111
+    indented code with 4 spaces and	one tab then 2  spaces 123222
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q; 123333
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%'; 123444
+emoji: 😀😁😂🤔🚀 123555
+ZWJ family: 👨‍👩‍👦‍👦 123666
+skin tone: 👍🏻 👍🏽 🧑🏿 123777
+flags: 🇨🇳 🇺🇸 🇯🇵 123888
+keycap: 1️⃣ #️⃣ mixed with é́ combining 123999
+symbols: ❤️ ⚽ 🎵 © ® ™ 123000
+Russian: Синий трактор, 12345, ежик 123111
+Greek: καλημέρα κόσμε 123222
+Japanese: カタカナとひらがな、漢字の混在。 123333
+Korean: 한국어 연습입니다 123 123444
+Arabic: السلام عليكم 42 123555
+Hebrew: שלום עולם 7 123666
+Devanagari: नमस्ते दुनिया 123777
+Thai: สวัสดี่ครับ 123888
+Fullwidth: ＡＢＳ １２３ ｊｋ 123999
+Combining marks: á ê ï õ u͆ x̧ 123000
+underscore_between_words: foo_bar baz_qux_42 123111
+digits_adjacent_letters: abc123def456ghi789 123222
+single digits: 1 2 3 4 5 6 7 8 9 0 123333
+mixed run: a1b2c3 d4e5f6 _7_8_9_ 123444
+decimal floats: 3.14159 2.71828 0.5 .5 5. 123555
+dates/times: 2026-12-06 14:23:59 2026/12/06 123666
+apostrophe edges: '' ''' '''s' 'll' 'd' 've' 123777
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT 123888
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b' 123999
+no-break space: a b  c d 123000
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]} 123111
+XML: <tag attr='v'>text</tag> 123222
+SQL injection-ish: '; DROP TABLE users; -- 123333
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠ 123444
+money: $5,000 €99 £100 ¥123 123555
+chemistry: H2O CO2 C6H12O6 NaCl+ 123666
+version: v1.2.3-beta+build.12345 123777
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin 123888
+你好，世界！这是一段中文测试文本。
+单机单卡极致推理引擎：手写 ptx 与 sass 内核。
+分页注意力、连续批处理、投机解码与分层 kv 缓存。
+混合精度 GEMM：IQ4_NL 量化 + DP4A 与 FP16 张量核心双路径。
+空格 测试：中文 与 ENGLISH 混排 以及 1234567890 数字。
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG.
+DON'T STOP; IT'S PETER'S AND THEY'RE ALL WE'VE GOT. I'D GO, YOU'LL SEE.
+QUOTING 'THIS' AND 'THAT' PLUS I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+MIXEDCASE CONTRACTION: O'CLOCK, ROCK 'N' ROLL, Y'ALL, MA'AM.
+A SENTENCE WITH  NUMBERS 1 22 333 4444 55555 AND 12345678901234567890.
+PUNCTUATION: (PARENTHESIS) [BRACKETS] {BRACES} <ANGLES> @AT #HASH $DOLLAR %PCT ^CARET &AMP *STAR.
+TABS	AND    MULTIPLE   SPACES  EVERYWHERE.   
+   LEADING WHITESPACE WITH TRAILING:  
+URL TEST: HTTPS://EXAMPLE.COM/PATH?Q=RUNLET&V=0.1#FRAG
+EMAIL: SOMEONE@EXAMPLE.COM; IPV6: ::1; IPV4: 10.0.0.1
+DEF ADD(A, B): RETURN A + B
+FN MAIN() !VOID { CONST X: U32 = 42; }
+FOR (INT I = 0; I < N; ++I) { C[I] = A[I] + B[I]; }
+IF (X >= 0 && Y <= 10) Z = A | B ^ C; ELSE Z = ~A;
+#INCLUDE <STDIO.H> INT MAIN() { PRINTF("HIN"); RETURN 0; }
+    INDENTED CODE WITH 4 SPACES AND	ONE TAB THEN 2  SPACES
+A=B+C*D/E-F%G; H<<=2; I>>=1; J&=K; L|=M; N^=O; P~=Q;
+SELECT * FROM USERS WHERE ID=123 AND NAME LIKE '%Q%';
+EMOJI: 😀😁😂🤔🚀
+ZWJ FAMILY: 👨‍👩‍👦‍👦
+SKIN TONE: 👍🏻 👍🏽 🧑🏿
+FLAGS: 🇨🇳 🇺🇸 🇯🇵
+KEYCAP: 1️⃣ #️⃣ MIXED WITH É́ COMBINING
+SYMBOLS: ❤️ ⚽ 🎵 © ® ™
+RUSSIAN: СИНИЙ ТРАКТОР, 12345, ЕЖИК
+GREEK: ΚΑΛΗΜΈΡΑ ΚΌΣΜΕ
+JAPANESE: カタカナとひらがな、漢字の混在。
+KOREAN: 한국어 연습입니다 123
+ARABIC: السلام عليكم 42
+HEBREW: שלום עולם 7
+DEVANAGARI: नमस्ते दुनिया
+THAI: สวัสดี่ครับ
+FULLWIDTH: ＡＢＳ １２３ ＪＫ
+COMBINING MARKS: Á Ê Ï Õ U͆ X̧
+UNDERSCORE_BETWEEN_WORDS: FOO_BAR BAZ_QUX_42
+DIGITS_ADJACENT_LETTERS: ABC123DEF456GHI789
+SINGLE DIGITS: 1 2 3 4 5 6 7 8 9 0
+MIXED RUN: A1B2C3 D4E5F6 _7_8_9_
+DECIMAL FLOATS: 3.14159 2.71828 0.5 .5 5.
+DATES/TIMES: 2026-12-06 14:23:59 2026/12/06
+APOSTROPHE EDGES: '' ''' '''S' 'LL' 'D' 'VE'
+CONTRACT LOOKAHEAD: DON'TYOU WE'LLSEE I'DGO IT'SS HE'ST
+WHITESPACE+LETTERS: ' A', 'A ', ' A A ', 'A  B'
+NO-BREAK SPACE: A B  C D
+JSON: {"KEY": "VALUE", "N": 42, "ARR": [1, 2, 3]}
+XML: <TAG ATTR='V'>TEXT</TAG>
+SQL INJECTION-ISH: '; DROP TABLE USERS; --
+MATH: X² + Y² = Z²; ∑Aᵢ ∀X ∃Y ≤ ≥ ≠
+MONEY: $5,000 €99 £100 ¥123
+CHEMISTRY: H2O CO2 C6H12O6 NACL+
+VERSION: V1.2.3-BETA+BUILD.12345
+PATH: /USR/LOCAL/CUDA-12.8/BIN/PTXAS -ARCH=SM_75 -O HELLO.CUBIN
+你好，世界！这是一段中文测试文本。
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。
+分页注意力、连续批处理、投机解码与分层 KV 缓存。
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。
+空格 测试：中文 与 English 混排 以及 1234567890 数字。
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+The quick brown fox jumps over the lazy dog.
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.
+Tabs	and    multiple   spaces  everywhere.   
+   Leading whitespace with trailing:  
+URL test: https://example.com/path?q=runlet&v=0.1#frag
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1
+def add(a, b): return a + b
+fn main() !void { const x: u32 = 42; }
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;
+#include <stdio.h> int main() { printf("hin"); return 0; }
+    indented code with 4 spaces and	one tab then 2  spaces
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%';
+emoji: 😀😁😂🤔🚀
+ZWJ family: 👨‍👩‍👦‍👦
+skin tone: 👍🏻 👍🏽 🧑🏿
+flags: 🇨🇳 🇺🇸 🇯🇵
+keycap: 1️⃣ #️⃣ mixed with é́ combining
+symbols: ❤️ ⚽ 🎵 © ® ™
+Russian: Синий трактор, 12345, ежик
+Greek: καλημέρα κόσμε
+Japanese: カタカナとひらがな、漢字の混在。
+Korean: 한국어 연습입니다 123
+Arabic: السلام عليكم 42
+Hebrew: שלום עולם 7
+Devanagari: नमस्ते दुनिया
+Thai: สวัสดี่ครับ
+Fullwidth: ＡＢＳ １２３ ｊｋ
+Combining marks: á ê ï õ u͆ x̧
+underscore_between_words: foo_bar baz_qux_42
+digits_adjacent_letters: abc123def456ghi789
+single digits: 1 2 3 4 5 6 7 8 9 0
+mixed run: a1b2c3 d4e5f6 _7_8_9_
+decimal floats: 3.14159 2.71828 0.5 .5 5.
+dates/times: 2026-12-06 14:23:59 2026/12/06
+apostrophe edges: '' ''' '''s' 'll' 'd' 've'
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b'
+no-break space: a b  c d
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}
+XML: <tag attr='v'>text</tag>
+SQL injection-ish: '; DROP TABLE users; --
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠
+money: $5,000 €99 £100 ¥123
+chemistry: H2O CO2 C6H12O6 NaCl+
+version: v1.2.3-beta+build.12345
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin
+你好，世界！这是一段中文测试文本。  
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。  
+分页注意力、连续批处理、投机解码与分层 KV 缓存。  
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。  
+空格 测试：中文 与 English 混排 以及 1234567890 数字。  
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！  
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。  
+The quick brown fox jumps over the lazy dog.  
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.  
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.  
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.  
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.  
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.  
+Tabs	and    multiple   spaces  everywhere.     
+   Leading whitespace with trailing:    
+URL test: https://example.com/path?q=runlet&v=0.1#frag  
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1  
+def add(a, b): return a + b  
+fn main() !void { const x: u32 = 42; }  
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }  
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;  
+#include <stdio.h> int main() { printf("hin"); return 0; }  
+    indented code with 4 spaces and	one tab then 2  spaces  
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;  
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%';  
+emoji: 😀😁😂🤔🚀  
+ZWJ family: 👨‍👩‍👦‍👦  
+skin tone: 👍🏻 👍🏽 🧑🏿  
+flags: 🇨🇳 🇺🇸 🇯🇵  
+keycap: 1️⃣ #️⃣ mixed with é́ combining  
+symbols: ❤️ ⚽ 🎵 © ® ™  
+Russian: Синий трактор, 12345, ежик  
+Greek: καλημέρα κόσμε  
+Japanese: カタカナとひらがな、漢字の混在。  
+Korean: 한국어 연습입니다 123  
+Arabic: السلام عليكم 42  
+Hebrew: שלום עולם 7  
+Devanagari: नमस्ते दुनिया  
+Thai: สวัสดี่ครับ  
+Fullwidth: ＡＢＳ １２３ ｊｋ  
+Combining marks: á ê ï õ u͆ x̧  
+underscore_between_words: foo_bar baz_qux_42  
+digits_adjacent_letters: abc123def456ghi789  
+single digits: 1 2 3 4 5 6 7 8 9 0  
+mixed run: a1b2c3 d4e5f6 _7_8_9_  
+decimal floats: 3.14159 2.71828 0.5 .5 5.  
+dates/times: 2026-12-06 14:23:59 2026/12/06  
+apostrophe edges: '' ''' '''s' 'll' 'd' 've'  
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT  
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b'  
+no-break space: a b  c d  
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}  
+XML: <tag attr='v'>text</tag>  
+SQL injection-ish: '; DROP TABLE users; --  
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠  
+money: $5,000 €99 £100 ¥123  
+chemistry: H2O CO2 C6H12O6 NaCl+  
+version: v1.2.3-beta+build.12345  
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin  
+ 你好，世界！这是一段中文测试文本。
+ 单机单卡极致推理引擎：手写 PTX 与 SASS 内核。
+ 分页注意力、连续批处理、投机解码与分层 KV 缓存。
+ 混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。
+ 空格 测试：中文 与 English 混排 以及 1234567890 数字。
+ 标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+ 长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+ The quick brown fox jumps over the lazy dog.
+ Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.
+ Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+ MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.
+ A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.
+ Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.
+ Tabs	and    multiple   spaces  everywhere.   
+    Leading whitespace with trailing:  
+ URL test: https://example.com/path?q=runlet&v=0.1#frag
+ Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1
+ def add(a, b): return a + b
+ fn main() !void { const x: u32 = 42; }
+ for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }
+ if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;
+ #include <stdio.h> int main() { printf("hin"); return 0; }
+     indented code with 4 spaces and	one tab then 2  spaces
+ a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;
+ SELECT * FROM users WHERE id=123 AND name LIKE '%q%';
+ emoji: 😀😁😂🤔🚀
+ ZWJ family: 👨‍👩‍👦‍👦
+ skin tone: 👍🏻 👍🏽 🧑🏿
+ flags: 🇨🇳 🇺🇸 🇯🇵
+ keycap: 1️⃣ #️⃣ mixed with é́ combining
+ symbols: ❤️ ⚽ 🎵 © ® ™
+ Russian: Синий трактор, 12345, ежик
+ Greek: καλημέρα κόσμε
+ Japanese: カタカナとひらがな、漢字の混在。
+ Korean: 한국어 연습입니다 123
+ Arabic: السلام عليكم 42
+ Hebrew: שלום עולם 7
+ Devanagari: नमस्ते दुनिया
+ Thai: สวัสดี่ครับ
+ Fullwidth: ＡＢＳ １２３ ｊｋ
+ Combining marks: á ê ï õ u͆ x̧
+ underscore_between_words: foo_bar baz_qux_42
+ digits_adjacent_letters: abc123def456ghi789
+ single digits: 1 2 3 4 5 6 7 8 9 0
+ mixed run: a1b2c3 d4e5f6 _7_8_9_
+ decimal floats: 3.14159 2.71828 0.5 .5 5.
+ dates/times: 2026-12-06 14:23:59 2026/12/06
+ apostrophe edges: '' ''' '''s' 'll' 'd' 've'
+ contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT
+ whitespace+letters: ' a', 'a ', ' a a ', 'a  b'
+ no-break space: a b  c d
+ JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}
+ XML: <tag attr='v'>text</tag>
+ SQL injection-ish: '; DROP TABLE users; --
+ math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠
+ money: $5,000 €99 £100 ¥123
+ chemistry: H2O CO2 C6H12O6 NaCl+
+ version: v1.2.3-beta+build.12345
+ path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin
+你好，世界！这是一段中文测试文本。 's
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。 't
+分页注意力、连续批处理、投机解码与分层 KV 缓存。 're
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。 've
+空格 测试：中文 与 English 混排 以及 1234567890 数字。 'm
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！ 'll
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。 'd
+The quick brown fox jumps over the lazy dog. 'S
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see. 'T
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE. 'Re
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am. 'RE
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890. 'LL
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star. 'VE
+Tabs	and    multiple   spaces  everywhere.    'D
+   Leading whitespace with trailing:   'Ll
+URL test: https://example.com/path?q=runlet&v=0.1#frag 's
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1 't
+def add(a, b): return a + b 're
+fn main() !void { const x: u32 = 42; } 've
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; } 'm
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a; 'll
+#include <stdio.h> int main() { printf("hin"); return 0; } 'd
+    indented code with 4 spaces and	one tab then 2  spaces 'S
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q; 'T
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%'; 'Re
+emoji: 😀😁😂🤔🚀 'RE
+ZWJ family: 👨‍👩‍👦‍👦 'LL
+skin tone: 👍🏻 👍🏽 🧑🏿 'VE
+flags: 🇨🇳 🇺🇸 🇯🇵 'D
+keycap: 1️⃣ #️⃣ mixed with é́ combining 'Ll
+symbols: ❤️ ⚽ 🎵 © ® ™ 's
+Russian: Синий трактор, 12345, ежик 't
+Greek: καλημέρα κόσμε 're
+Japanese: カタカナとひらがな、漢字の混在。 've
+Korean: 한국어 연습입니다 123 'm
+Arabic: السلام عليكم 42 'll
+Hebrew: שלום עולם 7 'd
+Devanagari: नमस्ते दुनिया 'S
+Thai: สวัสดี่ครับ 'T
+Fullwidth: ＡＢＳ １２３ ｊｋ 'Re
+Combining marks: á ê ï õ u͆ x̧ 'RE
+underscore_between_words: foo_bar baz_qux_42 'LL
+digits_adjacent_letters: abc123def456ghi789 'VE
+single digits: 1 2 3 4 5 6 7 8 9 0 'D
+mixed run: a1b2c3 d4e5f6 _7_8_9_ 'Ll
+decimal floats: 3.14159 2.71828 0.5 .5 5. 's
+dates/times: 2026-12-06 14:23:59 2026/12/06 't
+apostrophe edges: '' ''' '''s' 'll' 'd' 've' 're
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT 've
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b' 'm
+no-break space: a b  c d 'll
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]} 'd
+XML: <tag attr='v'>text</tag> 'S
+SQL injection-ish: '; DROP TABLE users; -- 'T
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠ 'Re
+money: $5,000 €99 £100 ¥123 'RE
+chemistry: H2O CO2 C6H12O6 NaCl+ 'LL
+version: v1.2.3-beta+build.12345 'VE
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin 'D
+你好，世界！这是一段中文测试文本。 123444
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。 123555
+分页注意力、连续批处理、投机解码与分层 KV 缓存。 123666
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。 123777
+空格 测试：中文 与 English 混排 以及 1234567890 数字。 123888
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！ 123999
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。 123000
+The quick brown fox jumps over the lazy dog. 123111
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see. 123222
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE. 123333
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am. 123444
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890. 123555
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star. 123666
+Tabs	and    multiple   spaces  everywhere.    123777
+   Leading whitespace with trailing:   123888
+URL test: https://example.com/path?q=runlet&v=0.1#frag 123999
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1 123000
+def add(a, b): return a + b 123111
+fn main() !void { const x: u32 = 42; } 123222
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; } 123333
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a; 123444
+#include <stdio.h> int main() { printf("hin"); return 0; } 123555
+    indented code with 4 spaces and	one tab then 2  spaces 123666
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q; 123777
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%'; 123888
+emoji: 😀😁😂🤔🚀 123999
+ZWJ family: 👨‍👩‍👦‍👦 123000
+skin tone: 👍🏻 👍🏽 🧑🏿 123111
+flags: 🇨🇳 🇺🇸 🇯🇵 123222
+keycap: 1️⃣ #️⃣ mixed with é́ combining 123333
+symbols: ❤️ ⚽ 🎵 © ® ™ 123444
+Russian: Синий трактор, 12345, ежик 123555
+Greek: καλημέρα κόσμε 123666
+Japanese: カタカナとひらがな、漢字の混在。 123777
+Korean: 한국어 연습입니다 123 123888
+Arabic: السلام عليكم 42 123999
+Hebrew: שלום עולם 7 123000
+Devanagari: नमस्ते दुनिया 123111
+Thai: สวัสดี่ครับ 123222
+Fullwidth: ＡＢＳ １２３ ｊｋ 123333
+Combining marks: á ê ï õ u͆ x̧ 123444
+underscore_between_words: foo_bar baz_qux_42 123555
+digits_adjacent_letters: abc123def456ghi789 123666
+single digits: 1 2 3 4 5 6 7 8 9 0 123777
+mixed run: a1b2c3 d4e5f6 _7_8_9_ 123888
+decimal floats: 3.14159 2.71828 0.5 .5 5. 123999
+dates/times: 2026-12-06 14:23:59 2026/12/06 123000
+apostrophe edges: '' ''' '''s' 'll' 'd' 've' 123111
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT 123222
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b' 123333
+no-break space: a b  c d 123444
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]} 123555
+XML: <tag attr='v'>text</tag> 123666
+SQL injection-ish: '; DROP TABLE users; -- 123777
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠ 123888
+money: $5,000 €99 £100 ¥123 123999
+chemistry: H2O CO2 C6H12O6 NaCl+ 123000
+version: v1.2.3-beta+build.12345 123111
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin 123222
+你好，世界！这是一段中文测试文本。
+单机单卡极致推理引擎：手写 ptx 与 sass 内核。
+分页注意力、连续批处理、投机解码与分层 kv 缓存。
+混合精度 GEMM：IQ4_NL 量化 + DP4A 与 FP16 张量核心双路径。
+空格 测试：中文 与 ENGLISH 混排 以及 1234567890 数字。
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG.
+DON'T STOP; IT'S PETER'S AND THEY'RE ALL WE'VE GOT. I'D GO, YOU'LL SEE.
+QUOTING 'THIS' AND 'THAT' PLUS I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+MIXEDCASE CONTRACTION: O'CLOCK, ROCK 'N' ROLL, Y'ALL, MA'AM.
+A SENTENCE WITH  NUMBERS 1 22 333 4444 55555 AND 12345678901234567890.
+PUNCTUATION: (PARENTHESIS) [BRACKETS] {BRACES} <ANGLES> @AT #HASH $DOLLAR %PCT ^CARET &AMP *STAR.
+TABS	AND    MULTIPLE   SPACES  EVERYWHERE.   
+   LEADING WHITESPACE WITH TRAILING:  
+URL TEST: HTTPS://EXAMPLE.COM/PATH?Q=RUNLET&V=0.1#FRAG
+EMAIL: SOMEONE@EXAMPLE.COM; IPV6: ::1; IPV4: 10.0.0.1
+DEF ADD(A, B): RETURN A + B
+FN MAIN() !VOID { CONST X: U32 = 42; }
+FOR (INT I = 0; I < N; ++I) { C[I] = A[I] + B[I]; }
+IF (X >= 0 && Y <= 10) Z = A | B ^ C; ELSE Z = ~A;
+#INCLUDE <STDIO.H> INT MAIN() { PRINTF("HIN"); RETURN 0; }
+    INDENTED CODE WITH 4 SPACES AND	ONE TAB THEN 2  SPACES
+A=B+C*D/E-F%G; H<<=2; I>>=1; J&=K; L|=M; N^=O; P~=Q;
+SELECT * FROM USERS WHERE ID=123 AND NAME LIKE '%Q%';
+EMOJI: 😀😁😂🤔🚀
+ZWJ FAMILY: 👨‍👩‍👦‍👦
+SKIN TONE: 👍🏻 👍🏽 🧑🏿
+FLAGS: 🇨🇳 🇺🇸 🇯🇵
+KEYCAP: 1️⃣ #️⃣ MIXED WITH É́ COMBINING
+SYMBOLS: ❤️ ⚽ 🎵 © ® ™
+RUSSIAN: СИНИЙ ТРАКТОР, 12345, ЕЖИК
+GREEK: ΚΑΛΗΜΈΡΑ ΚΌΣΜΕ
+JAPANESE: カタカナとひらがな、漢字の混在。
+KOREAN: 한국어 연습입니다 123
+ARABIC: السلام عليكم 42
+HEBREW: שלום עולם 7
+DEVANAGARI: नमस्ते दुनिया
+THAI: สวัสดี่ครับ
+FULLWIDTH: ＡＢＳ １２３ ＪＫ
+COMBINING MARKS: Á Ê Ï Õ U͆ X̧
+UNDERSCORE_BETWEEN_WORDS: FOO_BAR BAZ_QUX_42
+DIGITS_ADJACENT_LETTERS: ABC123DEF456GHI789
+SINGLE DIGITS: 1 2 3 4 5 6 7 8 9 0
+MIXED RUN: A1B2C3 D4E5F6 _7_8_9_
+DECIMAL FLOATS: 3.14159 2.71828 0.5 .5 5.
+DATES/TIMES: 2026-12-06 14:23:59 2026/12/06
+APOSTROPHE EDGES: '' ''' '''S' 'LL' 'D' 'VE'
+CONTRACT LOOKAHEAD: DON'TYOU WE'LLSEE I'DGO IT'SS HE'ST
+WHITESPACE+LETTERS: ' A', 'A ', ' A A ', 'A  B'
+NO-BREAK SPACE: A B  C D
+JSON: {"KEY": "VALUE", "N": 42, "ARR": [1, 2, 3]}
+XML: <TAG ATTR='V'>TEXT</TAG>
+SQL INJECTION-ISH: '; DROP TABLE USERS; --
+MATH: X² + Y² = Z²; ∑Aᵢ ∀X ∃Y ≤ ≥ ≠
+MONEY: $5,000 €99 £100 ¥123
+CHEMISTRY: H2O CO2 C6H12O6 NACL+
+VERSION: V1.2.3-BETA+BUILD.12345
+PATH: /USR/LOCAL/CUDA-12.8/BIN/PTXAS -ARCH=SM_75 -O HELLO.CUBIN
+你好，世界！这是一段中文测试文本。
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。
+分页注意力、连续批处理、投机解码与分层 KV 缓存。
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。
+空格 测试：中文 与 English 混排 以及 1234567890 数字。
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+The quick brown fox jumps over the lazy dog.
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.
+Tabs	and    multiple   spaces  everywhere.   
+   Leading whitespace with trailing:  
+URL test: https://example.com/path?q=runlet&v=0.1#frag
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1
+def add(a, b): return a + b
+fn main() !void { const x: u32 = 42; }
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;
+#include <stdio.h> int main() { printf("hin"); return 0; }
+    indented code with 4 spaces and	one tab then 2  spaces
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%';
+emoji: 😀😁😂🤔🚀
+ZWJ family: 👨‍👩‍👦‍👦
+skin tone: 👍🏻 👍🏽 🧑🏿
+flags: 🇨🇳 🇺🇸 🇯🇵
+keycap: 1️⃣ #️⃣ mixed with é́ combining
+symbols: ❤️ ⚽ 🎵 © ® ™
+Russian: Синий трактор, 12345, ежик
+Greek: καλημέρα κόσμε
+Japanese: カタカナとひらがな、漢字の混在。
+Korean: 한국어 연습입니다 123
+Arabic: السلام عليكم 42
+Hebrew: שלום עולם 7
+Devanagari: नमस्ते दुनिया
+Thai: สวัสดี่ครับ
+Fullwidth: ＡＢＳ １２３ ｊｋ
+Combining marks: á ê ï õ u͆ x̧
+underscore_between_words: foo_bar baz_qux_42
+digits_adjacent_letters: abc123def456ghi789
+single digits: 1 2 3 4 5 6 7 8 9 0
+mixed run: a1b2c3 d4e5f6 _7_8_9_
+decimal floats: 3.14159 2.71828 0.5 .5 5.
+dates/times: 2026-12-06 14:23:59 2026/12/06
+apostrophe edges: '' ''' '''s' 'll' 'd' 've'
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b'
+no-break space: a b  c d
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}
+XML: <tag attr='v'>text</tag>
+SQL injection-ish: '; DROP TABLE users; --
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠
+money: $5,000 €99 £100 ¥123
+chemistry: H2O CO2 C6H12O6 NaCl+
+version: v1.2.3-beta+build.12345
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin
+你好，世界！这是一段中文测试文本。  
+单机单卡极致推理引擎：手写 PTX 与 SASS 内核。  
+分页注意力、连续批处理、投机解码与分层 KV 缓存。  
+混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。  
+空格 测试：中文 与 English 混排 以及 1234567890 数字。  
+标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！  
+长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。  
+The quick brown fox jumps over the lazy dog.  
+Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.  
+Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.  
+MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.  
+A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.  
+Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.  
+Tabs	and    multiple   spaces  everywhere.     
+   Leading whitespace with trailing:    
+URL test: https://example.com/path?q=runlet&v=0.1#frag  
+Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1  
+def add(a, b): return a + b  
+fn main() !void { const x: u32 = 42; }  
+for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }  
+if (x >= 0 && y <= 10) z = a | b ^ c; else z = ~a;  
+#include <stdio.h> int main() { printf("hin"); return 0; }  
+    indented code with 4 spaces and	one tab then 2  spaces  
+a=b+c*d/e-f%g; h<<=2; i>>=1; j&=k; l|=m; n^=o; p~=q;  
+SELECT * FROM users WHERE id=123 AND name LIKE '%q%';  
+emoji: 😀😁😂🤔🚀  
+ZWJ family: 👨‍👩‍👦‍👦  
+skin tone: 👍🏻 👍🏽 🧑🏿  
+flags: 🇨🇳 🇺🇸 🇯🇵  
+keycap: 1️⃣ #️⃣ mixed with é́ combining  
+symbols: ❤️ ⚽ 🎵 © ® ™  
+Russian: Синий трактор, 12345, ежик  
+Greek: καλημέρα κόσμε  
+Japanese: カタカナとひらがな、漢字の混在。  
+Korean: 한국어 연습입니다 123  
+Arabic: السلام عليكم 42  
+Hebrew: שלום עולם 7  
+Devanagari: नमस्ते दुनिया  
+Thai: สวัสดี่ครับ  
+Fullwidth: ＡＢＳ １２３ ｊｋ  
+Combining marks: á ê ï õ u͆ x̧  
+underscore_between_words: foo_bar baz_qux_42  
+digits_adjacent_letters: abc123def456ghi789  
+single digits: 1 2 3 4 5 6 7 8 9 0  
+mixed run: a1b2c3 d4e5f6 _7_8_9_  
+decimal floats: 3.14159 2.71828 0.5 .5 5.  
+dates/times: 2026-12-06 14:23:59 2026/12/06  
+apostrophe edges: '' ''' '''s' 'll' 'd' 've'  
+contract lookahead: don'tyou we'llsee I'dgo it'sS he'sT  
+whitespace+letters: ' a', 'a ', ' a a ', 'a  b'  
+no-break space: a b  c d  
+JSON: {"key": "value", "n": 42, "arr": [1, 2, 3]}  
+XML: <tag attr='v'>text</tag>  
+SQL injection-ish: '; DROP TABLE users; --  
+math: x² + y² = z²; ∑aᵢ ∀x ∃y ≤ ≥ ≠  
+money: $5,000 €99 £100 ¥123  
+chemistry: H2O CO2 C6H12O6 NaCl+  
+version: v1.2.3-beta+build.12345  
+path: /usr/local/cuda-12.8/bin/ptxas -arch=sm_75 -o hello.cubin  
+ 你好，世界！这是一段中文测试文本。
+ 单机单卡极致推理引擎：手写 PTX 与 SASS 内核。
+ 分页注意力、连续批处理、投机解码与分层 KV 缓存。
+ 混合精度 GEMM：IQ4_NL 量化 + dp4a 与 fp16 张量核心双路径。
+ 空格 测试：中文 与 English 混排 以及 1234567890 数字。
+ 标点全角测试：「引号」『书名号』、顿号、冒号：分号；问号？叹号！
+ 长句测试：大语言模型的推理性能主要受显存带宽与内核实现质量的限制，而量化是降低显存占用的关键手段之一。
+ The quick brown fox jumps over the lazy dog.
+ Don't stop; it's Peter's and they're all we've got. I'd go, you'll see.
+ Quoting 'this' and 'THAT' plus I'M HERE, SHE'D KNOW, WE'LL WIN, IT'S FINE.
+ MixedCase contraction: o'clock, rock 'n' roll, y'all, ma'am.
+ A sentence with  numbers 1 22 333 4444 55555 and 12345678901234567890.
+ Punctuation: (parenthesis) [brackets] {braces} <angles> @at #hash $dollar %pct ^caret &amp *star.
+ Tabs	and    multiple   spaces  everywhere.   
+    Leading whitespace with trailing:  
+ URL test: https://example.com/path?q=runlet&v=0.1#frag
+ Email: someone@example.com; IPv6: ::1; IPv4: 10.0.0.1
+ def add(a, b): return a + b
+ fn main() !void { const x: u32 = 42; }
+ for (int i = 0; i < n; ++i) { c[i] = a[i] + b[i]; }

@@ -18,3 +18,9 @@ bin/
 # 编辑器/系统
 .DS_Store
 *.swp
+
+# generated GPU artifacts (embedded at build time)
+src/cuda/gen/
+
+# python
+__pycache__/
